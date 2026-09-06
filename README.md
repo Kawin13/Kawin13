@@ -32,7 +32,7 @@ An intelligent monitoring solution designed to estimate crowd density and suppor
 
 **Technologies:** Python, Computer Vision, Machine Learning, OpenCV, Data Visualization
 
-> Add project repository: https://github.com/Kawin13/Crowd-density-monitoring-and-management-system
+> Project repository: https://github.com/Kawin13/Crowd-density-monitoring-and-management-system
 
 ### 💰 Revenue Recovery System
 
@@ -47,7 +47,7 @@ An AI-assisted revenue recovery platform that identifies at-risk transactions or
 
 **Technologies:** Python, Machine Learning, FastAPI, React, PostgreSQL, Data Analytics
 
-> Add project repository: https://github.com/Kawin13/RecoverAi
+> Project repository: https://github.com/Kawin13/RecoverAi
 
 ### 🚢 Real-Time Maritime Vessel Tracking and Port Analytics System
 

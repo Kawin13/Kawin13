@@ -1,134 +1,157 @@
-# Hi, I'm Kawin D 👋
+<div align="center">
 
-### AI & Data Science Student | Machine Learning Enthusiast | Software Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=130&section=header" alt="" width="100%" />
 
-I am a third-year B.Tech student in **Artificial Intelligence and Data Science** at VSB Engineering College. I enjoy building practical AI, machine learning, analytics, and web-based solutions that address real-world problems. My current focus is strengthening my machine learning foundations and developing deployment-ready projects.
+# Kawin.D
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kawin-dharmaraj279319273)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kawindharma@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Kawin13-181717?style=for-the-badge&logo=github)](https://github.com/Kawin13)
+### Full-Stack Developer &nbsp;|&nbsp; AI & Data Science &nbsp;|&nbsp; Python & Java Developer
 
-## 👨‍💻 About Me
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;B.Tech+AI+%26+Data+Science+Student;Python+%26+Java+Developer;Exploring+Generative+AI)](https://github.com/Kawin13)
 
-- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science
-- 🤖 Interested in Machine Learning, NLP, data analytics, and intelligent automation
-- 🌱 Currently improving my skills in model development, evaluation, and deployment
-- 💡 I learn best by converting ideas into practical projects
-- 🤝 Open to internships, collaborations, hackathons, and AI/ML opportunities
-- 📍 Erode, Tamil Nadu, India
+I build practical software applications and explore how AI can make them smarter.
 
-## 🚀 Featured Projects
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kawin-dharmaraj-279319273/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kawin13)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kawindharma@gmail.com)
 
-### 👥 Crowd Density Monitoring and Management System
+</div>
 
-An intelligent monitoring solution designed to estimate crowd density and support safer crowd management. It helps identify high-density zones, visualize crowd conditions, and provide actionable information for administrators to reduce congestion and improve public safety.
+<br />
 
-**Key highlights:**
+## About Me
 
-- Processes visual data to estimate and monitor crowd levels
-- Categorizes areas based on density or risk levels
-- Supports real-time visualization and early-warning decisions
-- Useful for campuses, public events, transport hubs, and other crowded spaces
+I am a third-year B.Tech student in Artificial Intelligence and Data Science at VSB Engineering College, Karur. I enjoy building across the stack: interfaces in React.js, application logic in Python and Java, and data storage in MySQL.
 
-**Technologies:** Python, Computer Vision, Machine Learning, OpenCV, Data Visualization
+My interests lie in Machine Learning, Generative AI, and Natural Language Processing. I have built an NLP-based FAQ chatbot and an AI translation tool, completed the Infosys Springboard Internship 6.0, and competed in AI-focused hackathons.
 
-> Project repository: https://github.com/Kawin13/Crowd-density-monitoring-and-management-system
+I am looking for software engineering and AI internships where I can ship real features and keep learning from experienced engineers.
 
-### 💰 Revenue Recovery System
+<br />
 
-An AI-assisted revenue recovery platform that identifies at-risk transactions or customers and helps teams prioritize recovery actions. The system combines analytics, machine learning, and workflow automation to improve recovery decisions and make outcomes easier to track.
+## Technical Skills
 
-**Key highlights:**
+<table>
+  <tr>
+    <td width="220"><b>Programming Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" alt="Python, Java, JavaScript" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend Development</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, React" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" /></td>
+  </tr>
+  <tr>
+    <td><b>AI & Machine Learning</b></td>
+    <td>Machine Learning &nbsp;·&nbsp; Natural Language Processing &nbsp;·&nbsp; Generative AI &nbsp;·&nbsp; Prompt Engineering</td>
+  </tr>
+  <tr>
+    <td><b>Developer Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /> &nbsp;MySQL Workbench</td>
+  </tr>
+</table>
 
-- Detects and prioritizes high-risk revenue cases
-- Uses predictive scoring to support data-driven recovery decisions
-- Presents recovery metrics and case status through an interactive dashboard
-- Maintains a clear workflow for monitoring actions and outcomes
+<br />
 
-**Technologies:** Python, Machine Learning, FastAPI, React, PostgreSQL, Data Analytics
+## Professional Experience
 
-> Project repository: https://github.com/Kawin13/RecoverAi
+<table>
+  <tr>
+    <td>
+      <h3>Infosys Springboard Internship 6.0</h3>
+      <sub>December 2025 – February 2026</sub>
+      <p><b>Project:</b> Real-Time Maritime Vessel Tracking and Port Analytics System with Safety Visualization</p>
+      <ul>
+        <li>Worked on the vessel tracking, port analytics, and safety visualization components of the system.</li>
+        <li>Completed the internship program and all mandatory assignments.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-### 🚢 Real-Time Maritime Vessel Tracking and Port Analytics System
+<br />
 
-Developed during the **Infosys Springboard Internship 6.0**. The project focuses on vessel tracking, port analytics, and safety visualization to improve maritime situational awareness and support operational decision-making.
+## Featured Projects
 
-**Technologies:** Python, Data Analytics, Tracking Systems, Safety Visualization
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI Language Translation Tool</h3>
+      <p>A translation tool that uses AI techniques to convert text between languages.</p>
+      <p><b>Focus:</b> AI, Language Translation</p>
+      <!-- Add your repository button here, for example:
+      <a href="https://github.com/Kawin13/YOUR-REPO"><img src="https://img.shields.io/badge/View_Repository-58A6FF?style=flat-square&logo=github&logoColor=white" alt="View repository" /></a>
+      -->
+    </td>
+    <td width="50%" valign="top">
+      <h3>FAQ Chatbot Using NLP</h3>
+      <p>A chatbot that uses Natural Language Processing to understand and answer frequently asked questions.</p>
+      <p><b>Focus:</b> NLP, Chatbot Development</p>
+      <!-- Add your repository button here, for example:
+      <a href="https://github.com/Kawin13/YOUR-REPO"><img src="https://img.shields.io/badge/View_Repository-58A6FF?style=flat-square&logo=github&logoColor=white" alt="View repository" /></a>
+      -->
+    </td>
+  </tr>
+</table>
 
-### 🌐 AI Language Translation Tool
+<br />
 
-An AI-based application that translates text between languages through a simple user interface, helping users communicate across language barriers.
+## Certifications & Achievements
 
-**Technologies:** Python, NLP, Translation API
+| Issuer | Certifications |
+| :-- | :-- |
+| **Infosys Springboard** | AI Primer · Python Foundation · Principles of Generative AI · Internship 6.0 |
+| **NASSCOM FutureSkills Prime** | IoT & Digital Transformation (Gold) · Generative AI Fluency |
+| **Great Learning** | Prompt Engineering Masterclass |
+| **Cisco Networking Academy** | Introduction to IoT and Digital Transformation |
+| **Udemy** | C++ & Java Crash Course · Agile Fundamentals · Portfolio Website Development |
 
-### 💬 FAQ Chatbot Using NLP
+**Hackathons & Events**
 
-An NLP-powered chatbot that understands common user questions and returns relevant answers, reducing repetitive support work and improving response speed.
+- Fastathon, SRM Institute of Science and Technology
+- Build With AI, Innovatex 4.0 International Tech Fest
 
-**Technologies:** Python, Natural Language Processing, Machine Learning
+<br />
 
-## 🛠️ Technical Skills
+## GitHub Analytics
 
-### Programming Languages
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kawin13&show_icons=true&hide_border=false&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&border_color=30363D" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kawin13&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D" />
 
-### Machine Learning & Data Science
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Kawin13&background=0D1117&border=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
 
-- Supervised and unsupervised learning fundamentals
-- Data preprocessing, feature engineering, and exploratory data analysis
-- Classification, regression, clustering, and model evaluation
-- Natural language processing and computer vision fundamentals
-- Python libraries: NumPy, Pandas, scikit-learn, Matplotlib, and Seaborn
+<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Kawin13&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true" />
 
-### Development & Tools
+</div>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<br />
 
-- Web development: HTML, CSS, JavaScript
-- Databases: MySQL and relational database fundamentals
-- Tools: VS Code, GitHub, MySQL Workbench
+## Currently Exploring
 
-## 💼 Experience
+- Web Development
+- Database Systems
+- Cloud Computing
+- Computer Networking
+- Generative AI and Prompt Engineering
 
-### Infosys Springboard Internship 6.0
+<br />
 
-**December 2025 - February 2026**
+## Contact
 
-- Completed the internship and mandatory project assignment
-- Worked on real-time maritime vessel tracking, port analytics, and safety visualization
-- Gained practical experience in analytics-driven problem-solving and project development
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kawin-dharmaraj-279319273/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kawin13)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kawindharma@gmail.com)
 
-## 🏆 Certifications & Participation
+<div align="center">
 
-- Infosys Springboard: AI Primer, Python Foundation, Principles of Generative AI, Internship 6.0
-- NASSCOM FutureSkills Prime: IoT & Digital Transformation (Gold), Generative AI Fluency
-- Great Learning: Prompt Engineering Masterclass
-- Cisco Networking Academy: Introduction to IoT and Digital Transformation
-- Udemy: C++ & Java Crash Course, Agile Fundamentals, Portfolio Website Development
-- Fastathon: SRM Institute of Science and Technology
-- Build With AI: Innovatex 4.0 International Tech Fest
+<br />
 
-## 📊 GitHub Activity
+Open to software engineering and AI internships. Thanks for visiting.
 
-![Kawin's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kawin13&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kawin13&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=100&section=footer" alt="" width="100%" />
 
-## 🤝 Let's Connect
-
-I am interested in applying AI and machine learning to meaningful problems. If you have an internship opportunity, project idea, hackathon, or collaboration in AI/ML and software development, feel free to connect with me.
-
-📧 **Email:** [kawindharma@gmail.com](mailto:kawindharma@gmail.com)  
-🔗 **LinkedIn:** [Kawin Dharmaraj](https://linkedin.com/in/kawin-dharmaraj279319273)
-
----
-
-⭐ *Building skills one project at a time.*
+</div>

@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=130&section=header" alt="" width="100%" />
 
+<img src="./assets/profile.png" width="150" alt="Kawin.D" />
+
 # Kawin.D
 
 ### Full-Stack Developer &nbsp;|&nbsp; AI & Data Science &nbsp;|&nbsp; Python & Java Developer
@@ -9,6 +11,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;B.Tech+AI+%26+Data+Science+Student;Python+%26+Java+Developer;Exploring+Generative+AI)](https://github.com/Kawin13)
 
 I build practical software applications and explore how AI can make them smarter.
+
+<sub>B.Tech AI & Data Science &nbsp;·&nbsp; VSB Engineering College, Karur &nbsp;·&nbsp; Infosys Springboard Intern</sub>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kawin-dharmaraj-279319273/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kawin13)

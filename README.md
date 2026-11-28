@@ -45,11 +45,20 @@ I am looking for software engineering and AI internships where I can ship real f
   </tr>
   <tr>
     <td><b>AI & Machine Learning</b></td>
-    <td>Machine Learning &nbsp;·&nbsp; Natural Language Processing &nbsp;·&nbsp; Generative AI &nbsp;·&nbsp; Prompt Engineering</td>
+    <td>
+      <img src="https://img.shields.io/badge/Machine_Learning-1F6FEB?style=for-the-badge" alt="Machine Learning" />
+      <img src="https://img.shields.io/badge/NLP-1F6FEB?style=for-the-badge" alt="Natural Language Processing" />
+      <img src="https://img.shields.io/badge/Generative_AI-1F6FEB?style=for-the-badge" alt="Generative AI" />
+      <img src="https://img.shields.io/badge/Prompt_Engineering-1F6FEB?style=for-the-badge" alt="Prompt Engineering" />
+    </td>
   </tr>
   <tr>
     <td><b>Developer Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /> &nbsp;MySQL Workbench</td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
+      <br />
+      <img src="https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench" />
+    </td>
   </tr>
 </table>
 

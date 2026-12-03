@@ -122,12 +122,12 @@ I am looking for software engineering and AI internships where I can contribute 
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kawin13&show_icons=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8&border_color=30363D" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kawin13&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=30363D" />
+<img height="170" alt="GitHub stats" src="./assets/stats.svg" />
+<img height="170" alt="Top languages" src="./assets/top-langs.svg" />
 
 <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Kawin13&background=0D1117&border=30363D&ring=38BDF8&fire=38BDF8&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" />
 
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Kawin13&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" />
+<img alt="Contribution graph" src="./assets/activity-graph.svg" />
 
 </div>
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:0EA5E9&height=170&section=header&text=Kawin.D&fontSize=58&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Data%20Science%20%7C%20Python%20%26%20Java&descSize=17&descAlignY=65" alt="Kawin.D - Full-Stack Developer | AI & Data Science | Python & Java" width="100%" />
+<img src="./assets/banner.svg" alt="Kawin.D - Full-Stack Developer | AI & Data Science | Python & Java" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;B.Tech+AI+%26+Data+Science+Student;Python+%26+Java+Developer;Exploring+Generative+AI)](https://github.com/Kawin13)
 
@@ -145,6 +145,5 @@ Web Development &nbsp;·&nbsp; Database Systems &nbsp;·&nbsp; Cloud Computing &
 
 Open to software engineering and AI internships. Thanks for visiting.
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0EA5E9,100:0D1117&height=90&section=footer" alt="" width="100%" />
 
 </div>

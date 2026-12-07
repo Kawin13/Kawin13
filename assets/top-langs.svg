@@ -10,15 +10,15 @@
   <rect x="0.5" y="0.5" width="359" height="169" rx="8" fill="#0D1117" stroke="#30363D"/>
   <text x="24" y="34" font-size="16" font-weight="700" fill="#38BDF8">Most Used Languages</text>
   <g transform="translate(0, 52)" clip-path="url(#bar-clip)">
-    <rect x="24.00" y="0" width="148.98" height="8" fill="#3572A5"/>
-    <rect x="172.98" y="0" width="116.67" height="8" fill="#3178c6"/>
-    <rect x="289.65" y="0" width="19.59" height="8" fill="#f1e05a"/>
-    <rect x="309.24" y="0" width="10.22" height="8" fill="#663399"/>
-    <rect x="319.47" y="0" width="8.65" height="8" fill="#b07219"/>
-    <rect x="328.12" y="0" width="7.88" height="8" fill="#e34c26"/>
+    <rect x="24.00" y="0" width="148.95" height="8" fill="#3572A5"/>
+    <rect x="172.95" y="0" width="116.70" height="8" fill="#3178c6"/>
+    <rect x="289.65" y="0" width="19.58" height="8" fill="#f1e05a"/>
+    <rect x="309.23" y="0" width="10.23" height="8" fill="#663399"/>
+    <rect x="319.46" y="0" width="8.65" height="8" fill="#b07219"/>
+    <rect x="328.11" y="0" width="7.89" height="8" fill="#e34c26"/>
   </g>
   <circle cx="29" cy="84" r="5" fill="#3572A5"/>
-  <text x="40" y="88" font-size="12" fill="#C9D1D9">Python <tspan fill="#8B949E">47.8%</tspan></text>
+  <text x="40" y="88" font-size="12" fill="#C9D1D9">Python <tspan fill="#8B949E">47.7%</tspan></text>
   <circle cx="194" cy="84" r="5" fill="#3178c6"/>
   <text x="205" y="88" font-size="12" fill="#C9D1D9">TypeScript <tspan fill="#8B949E">37.4%</tspan></text>
   <circle cx="29" cy="108" r="5" fill="#f1e05a"/>

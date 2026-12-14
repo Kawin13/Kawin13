@@ -13,12 +13,12 @@
     <rect x="24.00" y="0" width="147.73" height="8" fill="#3572A5"/>
     <rect x="171.73" y="0" width="117.61" height="8" fill="#3178c6"/>
     <rect x="289.34" y="0" width="19.42" height="8" fill="#f1e05a"/>
-    <rect x="308.76" y="0" width="10.80" height="8" fill="#663399"/>
+    <rect x="308.76" y="0" width="10.81" height="8" fill="#663399"/>
     <rect x="319.57" y="0" width="8.58" height="8" fill="#b07219"/>
     <rect x="328.14" y="0" width="7.86" height="8" fill="#e34c26"/>
   </g>
   <circle cx="29" cy="84" r="5" fill="#3572A5"/>
-  <text x="40" y="88" font-size="12" fill="#C9D1D9">Python <tspan fill="#8B949E">47.4%</tspan></text>
+  <text x="40" y="88" font-size="12" fill="#C9D1D9">Python <tspan fill="#8B949E">47.3%</tspan></text>
   <circle cx="194" cy="84" r="5" fill="#3178c6"/>
   <text x="205" y="88" font-size="12" fill="#C9D1D9">TypeScript <tspan fill="#8B949E">37.7%</tspan></text>
   <circle cx="29" cy="108" r="5" fill="#f1e05a"/>
